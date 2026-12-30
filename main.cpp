@@ -1,5 +1,4 @@
-// SZABIST University Navigator - C++17 HTTP server + DSA chatbot
-// No Python, external AI API, database, or third-party C++ library is required.
+// SZABIST University Navigator
 #include <algorithm>
 #include <cctype>
 #include <cstdlib>
