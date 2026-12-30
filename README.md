@@ -20,9 +20,6 @@ If your compiler is installed elsewhere, edit the PATH line in `run_windows.bat`
 - BFS: breadth-first campus traversal.
 - DFS: depth-first campus traversal using a stack.
 
-## Student directory note
-The directory contains the five student names and roll numbers supplied for the project plus fifteen fictional sample records. All records are assigned BS AI, Section 3B. The additional names and roll numbers are placeholders, not verified student records; replace them with authorized class data before public use.
-
 ## Technology
 - C++17 backend and DSA implementations
 - HTML/CSS interface
